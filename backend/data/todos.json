@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cf582e0d-5d15-4a1e-84f8-5a8055df0f4a",
+    "title": "Q2 sunum hazırla",
+    "description": "Tüm metrikler dahil edilmeli",
+    "categoryId": "f19860e2-8338-4d6b-82bc-c81504ba8b13",
+    "completed": false,
+    "createdAt": "2026-03-14T19:21:27.307Z"
+  },
+  {
+    "id": "20837926-277a-4c2a-814d-d097a9ddcc86",
+    "title": "Figma tasarımı bitir",
+    "description": "Mobil responsive ekranlar eksik",
+    "categoryId": "f19860e2-8338-4d6b-82bc-c81504ba8b13",
+    "completed": false,
+    "createdAt": "2026-03-14T19:21:27.314Z"
+  },
+  {
+    "id": "0b4fe08d-cb47-4cc6-a1da-547db9cc5048",
+    "title": "Kod review yap",
+    "description": "PR #42 bekliyor",
+    "categoryId": "f19860e2-8338-4d6b-82bc-c81504ba8b13",
+    "completed": true,
+    "createdAt": "2026-03-14T19:21:27.324Z"
+  },
+  {
+    "id": "df145446-ea46-44d6-be1c-c376728d1496",
+    "title": "Kitap oku",
+    "description": "Atomic Habits — 3. bölüm",
+    "categoryId": "39d70502-b456-4240-b8ac-369bc2ec729a",
+    "completed": false,
+    "createdAt": "2026-03-14T19:21:27.372Z"
+  },
+  {
+    "id": "2aab27b8-9a0f-40e6-b364-7c75689f0552",
+    "title": "Spor salonu üyeliği yenile",
+    "description": "",
+    "categoryId": "776fb687-637a-4eb9-a461-c24fdc7b84c5",
+    "completed": false,
+    "createdAt": "2026-03-14T19:21:27.379Z"
+  },
+  {
+    "id": "2414565a-773a-4124-ba0f-b406fae85a95",
+    "title": "Vitamin al",
+    "description": "D vitamini ve Omega-3",
+    "categoryId": "855c65c8-8f48-47ee-8d15-ed3f8badd93a",
+    "completed": true,
+    "createdAt": "2026-03-14T19:21:27.384Z"
+  },
+  {
+    "id": "61553d05-336e-4da4-9ea5-587df0943960",
+    "title": "Market alışverişi",
+    "description": "Süt, yumurta, ekmek, zeytinyağı",
+    "categoryId": "855c65c8-8f48-47ee-8d15-ed3f8badd93a",
+    "completed": false,
+    "createdAt": "2026-03-14T19:21:27.396Z"
+  },
+  {
+    "id": "0995d4b1-aef1-470b-b615-2b8965ce8cfc",
+    "title": "Doktor randevusu al",
+    "description": "Yıllık genel kontrol",
+    "categoryId": "776fb687-637a-4eb9-a461-c24fdc7b84c5",
+    "completed": true,
+    "createdAt": "2026-03-14T19:21:27.402Z"
+  }
+]

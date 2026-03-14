@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm pkg:*)",
+      "Bash(timeout 5 node index.js)",
+      "mcp__9ce535d0-b994-4d04-b999-02f20efd1d04__notion-update-page",
+      "Bash(node -e \"import\\(''uuid''\\).then\\(m => console.log\\(Object.keys\\(m\\)\\)\\).catch\\(e => console.error\\(e.message\\)\\)\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node -e \":*)",
+      "Bash(node -e \"import\\(''express''\\).then\\(m => console.log\\(m.default.version || ''no version''\\)\\)\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[''''version'''']\\)\")",
+      "Bash(xxd /c/Users/44mir/Desktop/To-do/backend/index.js)",
+      "Bash(xxd /c/Users/44mir/Desktop/To-do/backend/routes/categories.js)",
+      "Bash(netstat -ano)",
+      "Bash(powershell -Command 'Stop-Process -Id 22648 -Force' 2)",
+      "Bash(/dev/null sleep:*)",
+      "Bash(npm create:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(powershell -Command \"Get-NetTCPConnection -LocalPort 3001 -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess | ForEach-Object { Stop-Process -Id $_-Force -ErrorAction SilentlyContinue }\")",
+      "Bash(powershell -Command \"netstat -ano | findstr '':3001''\")",
+      "Bash(powershell -Command \"Stop-Process -Id 23084 -Force\")",
+      "Bash(ls /c/Users/44mir/Desktop/To-do/frontend/node_modules/.bin/vite*)",
+      "Bash(node -e \"console.log\\(require\\(''/c/Users/44mir/Desktop/To-do/frontend/node_modules/vite/package.json''\\).bin\\)\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d.get\\(''''bin'''',{}\\)\\)\")"
+    ]
+  }
+}
